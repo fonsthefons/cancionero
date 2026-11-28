@@ -15,7 +15,9 @@ song_tags:
 ---
 Em     C7      D Em
 Ruah Ruah Ruah
+Em     C7      D Em
 Ruah Ruah Ruah
+Em     C7      D Em
 Ruah Ruah Ruah
 
 Em                         C7
@@ -25,5 +27,7 @@ Sino el Espíritu de Dios x2
 
 Em     C7      D Em
 Ruah Ruah Ruah
+Em     C7      D Em
 Ruah Ruah Ruah
+Em     C7      D Em
 Ruah Ruah Ruah

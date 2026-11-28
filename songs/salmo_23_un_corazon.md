@@ -88,7 +88,9 @@ Tú estás conmigo
 Y si caigo o me pierdo
             Am7   C/E
 Vienes a buscarme
+       Fmaj7       G
 No me olvidas y me encuentras
+      Am7      C/E
 Y nunca te rindes
 
     Am7            F2

@@ -23,7 +23,10 @@ Am G
 Mi alma clama por tu Espíritu
 Am G            C
 Eres mi único anhelo
+Am G
+    C                Cmaj7
 Eres la llama que enciende mi ser
+Am G            C
 Mi protector y mi consuelo
 
 Am G C
@@ -48,7 +51,10 @@ Am G
 Tu Santo Espíritu está sobre mí
 Am G            Cmaj7
 Para anunciar las buenas nuevas
+Am G
+    C           Cmaj7
 Dar libertad a los cautivos
+Am G            Cmaj7
 Y sanidad a los heridos
 
 Am G C

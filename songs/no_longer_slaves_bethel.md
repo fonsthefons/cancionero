@@ -64,8 +64,11 @@ I am a child of God
 
 F#m E A D
 oooo oooo ooo oo ooo
+F#m E A D
 oooo oooo oo oo oo
+F#m E A D
 oooo oooo ooo oo ooo
+F#m E A D
 oooo oooo oo oo oo
 
 F#m       E

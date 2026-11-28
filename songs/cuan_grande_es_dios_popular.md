@@ -142,7 +142,7 @@ C Am F G C
 Mi corazón entona la canción
                G F                 C G
 cuán grande es el   cuán grande es el
-       c     F          C
+       C     F          C
 Mi corazón entona la canción
                G Dm                C
 cuán grande es el   cuán grande es el

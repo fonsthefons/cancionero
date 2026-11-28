@@ -44,6 +44,7 @@ Jesucristo basta
      G       Am
 Jesucristo basta
 
+F C Am C
 Fuimos alcanzados
 Por Su gran amor
 Con brazos abiertos
@@ -78,10 +79,13 @@ Uoh, uoh
 
 F                     Am   G
 Tal y como somos, nos amó
+F                        Am   G
 Hoy, nos acercamos sin temor, sin temor
+F                     Am   G
 Tal y como somos, nos amó, ooh
 F                        Am   G
 Hoy, nos acercamos sin temor
+C           G            Am
 Y él es el agua que al beber
       F              C
 Nunca más tendremos sed
@@ -102,6 +106,7 @@ Yeh, uoh
      G       Am
 Jesucristo basta
 Yeh (uoh)
+F C Am C
 Ahora hay un futuro
 Y esperanza fiel
 En Su amor, confiamos

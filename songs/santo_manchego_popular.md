@@ -23,6 +23,7 @@ Saaaanto
 El cielo y la tierra
 están llenos de tu Gloria
 
+Em D C D
 Saaaanto
 Saaaanto
 Saaaanto

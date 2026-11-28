@@ -76,7 +76,9 @@ A través de alguien precioso
 Maravillas que creé
 
 
+     Em     C           G            D
 Pues yo te hice asi perfecto, de verdad
+  Em       C           G            D
 Pensé cada uno de tus gestos para amar
         Em             C
 Pues en ti están mis huellas

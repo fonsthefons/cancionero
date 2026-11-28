@@ -40,6 +40,7 @@ Otra vez
         Em   C   G   D
 Otra vez
 
+Em G
 En tu presencia
 Todo tiene sentido
 Tu yugo es fácil

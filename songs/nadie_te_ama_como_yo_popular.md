@@ -64,7 +64,7 @@ F        D                G
  junto a ti Yo siempre he ido.
 C      G/B            Am   
  Aún a veces te he cargado,
-F           D          G     G4sus G7
+F           D          G     Gsus4 G7
  Yo he sido tu mejor amigo.
 
               C  G      Am

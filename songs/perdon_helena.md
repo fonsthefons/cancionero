@@ -24,7 +24,7 @@ Si solo tal vez,
 me dices por qué yo vuelvo a caer de nuevo, Señor 
              G              Am
 No puedo esta vez, ya me derrumbe. 
-               F                  FAm
+               F                  Fm
 Y caigo a tus pies perforados, yo puse esos clavos. 
 
 
@@ -43,11 +43,11 @@ Confieso mis faltas, con eso no alcanza.
 Luego tu me abrazas y siento calor 
                G                  Am
 Encuentro tus ojos, tan puros tan claros, 
-               F                   FAm
+               F                   Fm
 Los mios con llanto tan tristes e insanos 
            C              G
 te dicen perdón, te ruego perdón 
-            Am              F    FAm
+            Am              F    Fm
 te claman Señor, me quedo con vos. 
 
 

@@ -54,7 +54,9 @@ Al verte herido reinando en la cruz
 Dices mi nombre
   C                    Bb   C
 Suenan tambores al escucharte
+           F
 Oigo las voces de aquellos hombres
+  C        Bb   C
 Que tienen hambre
 
           F                C

@@ -102,6 +102,9 @@ Renovame en tu sonrisa, sopla.
 
 E      A       C#m         A B7
 Sopla, sopla, sopla Señor, sopla
+E      A       C#m         A B7
 Sopla, sopla, sopla Señor, sopla
+E      A       C#m         A B7
 Sopla, sopla, sopla Señor, sopla
+E      A       C#m         A B7
 Sopla, sopla, sopla Señor, sopla
