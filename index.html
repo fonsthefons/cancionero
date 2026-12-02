@@ -612,6 +612,22 @@ body.drawer-open {
     font-size: 1rem;
 }
 
+.horas-session {
+    margin-left: 8px;
+    padding: 2px 8px;
+    min-height: 0;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    vertical-align: middle;
+}
+
+@media (pointer: coarse) {
+    .horas-session {
+        min-height: 36px;
+        padding: 6px 10px;
+    }
+}
+
 .subtag-index {
     padding-left: 1em;
 }
@@ -1243,6 +1259,7 @@ body.tour-on .drawer .nav {
     .controls,
     .formula-pick,
     .syllables-toggle,
+    .horas-session,
     .print-dialog {
         display: none !important;
     }
@@ -6859,8 +6876,8 @@ body.tour-on .drawer .nav {
   <button data-action="session-toggle" aria-pressed="false">+ Session</button>
 </div>
 <div class="lyrics">
-<div class="verse"><div class="chord-line">G C Em C</div><div class="chord-line">G C Em<span class="sep">-</span>D<span class="sep">-</span>C</div><div class="line-pair"><div class="chord-line">G      C</div>Ven Espíritu Ven</div><div class="line-pair"><div class="chord-line">Em     C</div>Ven Espíritu Ven</div><div class="line-pair"><div class="chord-line">G      C</div>Ven Espíritu Ven</div><div class="line-pair"><div class="chord-line">     Em<span class="sep">-</span>D<span class="sep">-</span>C</div>Llena mi corazón (bis x2)</div></div>
-<div class="verse"><div class="line-pair"><div class="chord-line">G        D</div>Ven con tu fuego que me abrasa</div><div class="line-pair"><div class="chord-line">Em      C</div>Ven con tu agua que me sana</div><div class="line-pair"><div class="chord-line">G        D</div>Ven con tu brisa que me conforta</div><div class="line-pair"><div class="chord-line">Em<span class="sep">-</span>D<span class="sep">-</span>C</div>Y refresca mi corazón</div></div>
+<div class="verse"><div class="chord-line">G C Em C</div><div class="chord-line">G C Em<span class="sep">-</span>D<span class="sep">-</span>C</div><div class="line-pair bold"><div class="chord-line">G            C</div>Ven Espíritu Ven</div><div class="line-pair bold"><div class="chord-line">Em           C</div>Ven Espíritu Ven</div><div class="line-pair bold"><div class="chord-line">G            C</div>Ven Espíritu Ven</div><div class="line-pair bold"><div class="chord-line">         Em<span class="sep">-</span>D<span class="sep">-</span>C</div>Llena mi corazón (bis x2)</div></div>
+<div class="verse"><div class="line-pair"><div class="chord-line">           G               D</div>Ven con tu fuego que me abrasa</div><div class="line-pair"><div class="chord-line">           Em          C</div>Ven con tu agua que me sana</div><div class="line-pair"><div class="chord-line">           G                D</div>Ven con tu brisa que me conforta</div><div class="line-pair"><div class="chord-line">Em<span class="sep">-</span>D<span class="sep">-</span>C</div>Y refresca mi corazón</div></div>
 </div>
 </article>
 <article class="song" id="song-ven_espiritu_ven_purificame_popular" data-title="Ven Espíritu Ven (Purifícame)" data-autor="popular" data-key="C" style="--chars: 30">
@@ -7273,7 +7290,7 @@ const BOOK = {"storagePrefix": "cancionero.", "notationSetting": true, "installT
 
 const actionHandlers = {};
 
-// handler(button, song) — `song` is the enclosing .song element, or null.
+// handler(button, song, event) — `song` is the enclosing .song element, or null.
 function onAction(name, handler) {
     actionHandlers[name] = handler;
 }
@@ -7282,7 +7299,7 @@ document.addEventListener("click", (event) => {
     const button = event.target.closest("[data-action]");
     if (!button) return;
     const handler = actionHandlers[button.dataset.action];
-    if (handler) handler(button, button.closest(".song"));
+    if (handler) handler(button, button.closest(".song"), event);
 });
 
 // Set the text of every button with this data-action (e.g. global toggles).
@@ -8126,6 +8143,14 @@ onAction("session-toggle", (button, song) => {
 });
 onAction("session-clear", () => {
     if (confirm("Clear the whole session?")) setSession([]);
+});
+onAction("session-load", (button, _song, event) => {
+    event.preventDefault();
+    const ids = [...new Set((button.dataset.songs || "").split(","))]
+        .filter((id) => document.getElementById(id)?.classList.contains("song"));
+    setSession(ids);
+    document.getElementById("session").open = true;
+    setDrawerOpen(true);
 });
 
 // Share: a link with ?session=id1,id2 that replaces the opener's session

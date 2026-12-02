@@ -2,33 +2,35 @@
 title: Ven Espiritu Ven
 key: G
 autor: Teresa
-link: ""
-capo: 1
+capo: "1"
 song_tags:
-  alabanza:
-    - primer_ciclo
-  misa: 
+  misa:
     - entrada
     - comunion
+  alabanza:
+    - primer_ciclo
   tema:
     - espiritu
 ---
+
+**
 G C Em C
 G C Em-D-C
-G      C
+G            C
 Ven Espíritu Ven
-Em     C
+Em           C
 Ven Espíritu Ven
-G      C
+G            C
 Ven Espíritu Ven
-     Em-D-C
+         Em-D-C
 Llena mi corazón (bis x2)
+**
 
-G        D
+           G               D
 Ven con tu fuego que me abrasa
-Em      C
+           Em          C
 Ven con tu agua que me sana
-G        D
+           G                D
 Ven con tu brisa que me conforta
 Em-D-C
 Y refresca mi corazón
