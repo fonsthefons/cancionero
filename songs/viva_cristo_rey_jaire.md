@@ -5,40 +5,40 @@ autor: Jaire
 link: "https://open.spotify.com/track/4p4FTS0SfIIca9nuixNEjv?si=8e3785ceec274316"
 capo: 0
 song_tags:
+  misa:
+    - entrada
+    - salida
   alabanza:
     - segundo_ciclo
     - tercer_ciclo
     - cuarto_ciclo
-  misa: 
-    - entrada
-    - salida
   tema:
     - cristo
 ---
 G D C D (x2)
 
-        G
+   G
 un grito de guerra
-           D                    C
+      D                    C
 se escucha en la faz de la tierra
-           	D
+             D
 y en todo lugar
 
     
-          G
+    G
 los prestos guerreros
-        D
+   D
 empuñan su espada
-             C            D
+        C             D
 y se enlistan para pelear
 
-         G             D      Em
+     G       D          Em
 para eso han sido entrenados
-   C                 D
+C                 D
 defenderan la verdad
-   G              D      Em
+   G        D       Em
 y no les sera arrebatado
-       C                      D
+   C                         D
 el fuego que en su sangre esta
 
 
@@ -46,13 +46,13 @@ el fuego que en su sangre esta
 
             G         D       Em
 Viva Cristo Rey, Viva Cristo Rey
-       C                           D         G
+   C                      D                   G
 el grito de guerra que enciende la tierraaaaa
-            D     Em     C               		 D
+     D      Em   C                   D
 Viva Cristo Rey, nuestro soberano Señor,
-  C                 		D
+C                      D
 nuestro capitan y campeon,
-        C        	D            
+    C        D               G
 pelear por el, es todo un honor
 
 G  D C D
@@ -80,13 +80,13 @@ su fuerza es la de Dios
 
             G         D       Em
 Viva Cristo Rey, Viva Cristo Rey
-       C                           D         G
+   C                      D                   G
 el grito de guerra que enciende la tierraaaaa
-            D     Em     C               		 D
+     D      Em   C                   D
 Viva Cristo Rey, nuestro soberano Señor,
-  C                 		D
+C                      D
 nuestro capitan y campeon,
-        C        	D            
+    C        D               G
 pelear por el, es todo un honor
 
 G  D C D
@@ -115,13 +115,13 @@ y se postra el corazon
 
             G         D       Em
 Viva Cristo Rey, Viva Cristo Rey
-       C                           D         G
+   C                      D                   G
 el grito de guerra que enciende la tierraaaaa
-            D     Em     C               		 D
+     D      Em   C                   D
 Viva Cristo Rey, nuestro soberano Señor,
-  C                 		D
+C                      D
 nuestro capitan y campeon,
-        C        	D            
+    C        D               G
 pelear por el, es todo un honor
 
 G  D C D
