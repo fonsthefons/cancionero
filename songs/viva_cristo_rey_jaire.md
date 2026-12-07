@@ -58,22 +58,22 @@ pelear por el, es todo un honor
 G  D C D
 G  D C D
 
-       G			     D		
+  G                 D
 sabemos que esta batalla no es facil
-      C			        D
+  C                  D
 y muchos se acóbardaran
-     G			     D
+  G                  D
 y bajo los dardos de nuestro enemigo
-        C		       D
+    C           D
 sin duda pereceran
 
-G	         D		Em
+G         D            Em
 yo tendre mi espada en alto
-C			  D
+C                 D
 como la usa mi Señor
-    G            D		    Em
+  G          D        Em
 a el nada lo ha derrotado
-  C			   D
+C                  D
 su fuerza es la de Dios
 
 "coro"
@@ -93,22 +93,22 @@ G  D C D
 G  D C D
 
 
-G			  D		
+G               D
 no conocemos mayor alegria
-         C	     		 D
+     C                  D
 no existe mas honroso afan
-	G	         		  D
+    G                   D
 que con mis hermanos estar en la linea
-    C			     D
+  C                    D
 y juntos la vida entregar
 
-    G		D	   Em
+  G         D      Em
 a El que merece la gloria
-     C			   D
+  C                 D
 y nos recluto por amor
-         G	 D	   Em
+     G        D       Em
 ante El la rodilla se dobla
- 	    C		 D
+C                   D
 y se postra el corazon
 
 "coro"
