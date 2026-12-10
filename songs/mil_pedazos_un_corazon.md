@@ -1,5 +1,6 @@
 ---
 title: Mil Pedazos
+key: Bm
 autor: Un Corazón
 capo: "0"
 song_tags:
