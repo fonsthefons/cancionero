@@ -1,5 +1,6 @@
 ---
 title: Lo unico que quieres
+key: G
 autor: Tuyo
 capo: "5"
 song_tags:
