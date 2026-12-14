@@ -3,6 +3,7 @@ title: Lo unico que quieres
 key: G
 autor: Tuyo
 capo: "5"
+link: "https://open.spotify.com/track/6NdBAt6RU9JkHZJYFMw4XB"
 song_tags:
   misa:
     - ofertorio
@@ -34,6 +35,7 @@ A elegir la mejor parte
  
 Estribillo
  
+**
 C
 Si todo lo que quieres
 D
@@ -46,6 +48,7 @@ D
 Y es lo único que quieres
 G               D   G
 Aquí tienes mi corazón
+**
 
  
 [Verse]
@@ -72,6 +75,7 @@ Yo quiero ser santo
  
 [Chorus]
  
+**
 C
 Si todo lo que quieres
 D
@@ -84,6 +88,7 @@ D
 Y es lo único que quieres
 G               D  G
 Aquí tienes mi corazón
+**
  
 [Bridge]
 G         Bm
@@ -105,6 +110,7 @@ Esta es mi alabanza
  
 [Chorus]
  
+**
 C
 Si todo lo que quieres
 D
@@ -117,3 +123,4 @@ D
 Y es lo único que quieres
 G               D  G
 Aquí tienes mi corazón
+**

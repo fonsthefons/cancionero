@@ -3,6 +3,7 @@ title: Mil Pedazos
 key: Bm
 autor: Un Corazón
 capo: "0"
+link: "https://open.spotify.com/track/0BJbrz72CTsOG6wqwEKxTa"
 song_tags:
   misa:
     - comunion
