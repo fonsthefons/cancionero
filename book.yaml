@@ -2,4 +2,5 @@ title: Cancionero
 storage_key: cancionero
 install_tip: banner
 strict_tags: true
+one_song_view: true
 url: https://fonsthefons.github.io/cancionero/
